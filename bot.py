@@ -6,7 +6,7 @@ TOKEN = os.getenv("DISCORD_TOKEN")
 GUILD_ID = os.getenv("GUILD_ID")
 
 if not TOKEN:
-    raise RuntimeError("Saknar DISCORD_TOKEN i miljövariablerna (Codespaces Secrets).")
+    raise RuntimeError("Saknar DISCORD_TOKEN i miljövariablerna.")
 
 
 class MyBot(discord.Client):
@@ -32,6 +32,11 @@ client = MyBot()
 @client.tree.command(name="ping", description="Svarar med Pong!")
 async def ping(interaction: discord.Interaction):
     await interaction.response.send_message("Pong!")
+
+
+@client.tree.command(name="hashem", description="Shema Jisrael")
+async def hashem(interaction: discord.Interaction):
+    await interaction.response.send_message("שְׁמַע יִשְׂרָאֵל ה׳ אֱלֹהֵינוּ ה׳ אֶחָד")
 
 
 @client.event
