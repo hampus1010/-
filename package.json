@@ -1,0 +1,24 @@
+{
+  "name": "-",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hampus1010/-.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/hampus1010/-/issues"
+  },
+  "homepage": "https://github.com/hampus1010/-#readme",
+  "dependencies": {
+    "discord.js": "^14.28.1"
+  }
+}
